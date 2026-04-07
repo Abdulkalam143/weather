@@ -1,0 +1,124 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(-45deg, #1d2671, #c33764, #00c6ff, #0072ff);
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+  color: white;
+  text-align: center;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% }
+  50% { background-position: 100% }
+  100% { background-position: 0% }
+}
+
+.app {
+  margin-top: 50px;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+/* Search */
+.search-box input {
+  padding: 12px;
+  width: 220px;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+}
+
+.search-box button {
+  padding: 12px 15px;
+  margin: 5px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  background: rgba(255,255,255,0.2);
+  color: white;
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  transform: scale(1.1);
+  background: rgba(255,255,255,0.3);
+}
+
+/* Card */
+.card {
+  margin: 30px auto;
+  padding: 25px;
+  width: 300px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Top */
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#icon {
+  width: 80px;
+}
+
+/* Text */
+.temp {
+  font-size: 3rem;
+}
+
+.desc {
+  font-size: 1.2rem;
+}
+
+.humidity {
+  opacity: 0.8;
+}
+
+/* Forecast */
+.forecast {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.forecast-card {
+  background: rgba(255,255,255,0.15);
+  padding: 12px;
+  border-radius: 12px;
+  width: 100px;
+  transition: 0.3s;
+}
+
+.forecast-card:hover {
+  transform: scale(1.1);
+}
+
+/* Loader */
+.loader {
+  border: 6px solid rgba(255,255,255,0.3);
+  border-top: 6px solid white;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  margin: 20px auto;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  100% { transform: rotate(360deg); }
+}
